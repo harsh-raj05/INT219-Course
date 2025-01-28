@@ -1,0 +1,50 @@
+body{
+    background-color: blue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.profile-card{
+    background-color: white;
+    border-radius: 15px;
+    padding: 20px; 
+    width: 360px; 
+}
+
+.profile-card .profile-img img{
+    border-radius: 50%;
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border: 3px solid red;
+}
+
+.profile-card .name{
+    color: black;
+    font-size: 1.8em;
+    font-weight: bold;
+}
+
+.profile-card .bio{
+    color: grey;
+    font-size: 1.1em;
+}
+
+.profile-card .social-link .btn1, .btn2{
+    text-decoration: none;
+    background-color: purple;
+    color: white;
+    padding: 12px;
+    border-radius: 25px;
+    font-size: 1.3em;
+    font-weight: bold;
+    margin: 5px;
+    display: inline-block;
+}
+
+.profile-card .social-link .btn1:hover, .btn2:hover{
+    background-color: red;
+    transform: translate(1px, 1px);
+}

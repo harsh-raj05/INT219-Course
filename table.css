@@ -1,0 +1,29 @@
+body{
+    margin: 0;
+    background-color: antiquewhite;
+}
+
+.table-container{
+    background-color: aquamarine;
+    max-width: 200px;
+    overflow: hidden;
+}
+
+.table{
+    border-collapse: collapse;
+    width: 100%;
+}
+
+thead{
+    background-color: chocolate;
+    color: white;
+}
+
+th,td{
+    text-align: center;
+    border: 1px solid black;
+}
+
+td:hover{
+    background-color: yellow;
+}

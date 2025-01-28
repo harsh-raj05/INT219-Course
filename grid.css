@@ -1,0 +1,19 @@
+.grid-container{
+    background-color: violet;
+    display: grid;
+    /* grid-template-rows: auto 100px auto;
+    grid-template-columns: auto 100px auto; */
+    grid-template: 90px 50px 100px/100px 200px 100px;
+    grid-gap: 50px 10px;
+}
+
+.grid-item{
+    background-color: green;
+    border: 1px solid red;
+    padding:10px;
+}
+
+#item1{
+    grid-row-start: 2;
+    grid-row-end: span 2;
+}
