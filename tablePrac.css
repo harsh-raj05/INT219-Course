@@ -1,0 +1,14 @@
+.table-container{
+    background-color: aquamarine;
+    max-width: 400px;
+    overflow: hidden;
+}
+
+th,td{
+    text-align: center;
+    border: 1px solid black;
+}
+
+td:hover{
+    background-color: yellow;
+}

@@ -1,0 +1,32 @@
+/* body{
+    background-color: aquamarine;
+} */
+
+*{
+    background-color: aquamarine;
+}
+
+h3{
+    color:blue;
+}
+/*class selector*/
+.heading4{
+    color:darkgreen;
+}
+/* id selector */
+#heading5{
+    color:burlywood;
+}
+/* group selector */
+p,a{
+    color: red;
+}
+
+/* attribute selector */
+input[type="text"]{
+    border:1px solid red;
+}
+/* psuedo class selector */
+a:hover{
+    color: blue;
+}
